@@ -45,7 +45,7 @@
     "@commitlint/cli": "^20.1.0",
     "@commitlint/config-conventional": "^20.0.0",
     "@stylistic/eslint-plugin": "^2",
-    "@types/aws-lambda": "^8.10.165",
+    "@types/aws-lambda": "^8.10.166",
     "@types/jest": "^30.0.0",
     "@types/jsonfile": "^6.1.4",
     "@types/mailparser": "^3.9.0",
