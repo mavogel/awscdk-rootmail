@@ -976,7 +976,7 @@ exports[`ses-receive-stack ses-receive-stack-create 1`] = `
       "Properties": {
         "Code": {
           "S3Bucket": "cdk-hnb659fds-assets-1234-eu-west-1",
-          "S3Key": "606534f1e23800144b0c4be1355388e7b05795bf47f95ca6da80d927054bee1b.zip",
+          "S3Key": "c4a713a657c1e394ea929bd87fbf1abdc500cb35a0d074cc9fe60731b29f73dc.zip",
         },
         "Environment": {
           "Variables": {
@@ -1094,7 +1094,7 @@ exports[`ses-receive-stack ses-receive-stack-custom-ses 1`] = `
       "Properties": {
         "Code": {
           "S3Bucket": "cdk-hnb659fds-assets-1234-eu-west-1",
-          "S3Key": "5d97c75076aa3c01bf3a4ca9c9ad77f07d8ee4eb3dc5867304618ed2c6b92546.zip",
+          "S3Key": "e86f960de1da647ce35f8e2be4871cd41f26905be34ddb6a373c3ac313eba1bb.zip",
         },
         "Environment": {
           "Variables": {
