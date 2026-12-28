@@ -3203,7 +3203,7 @@ exports[`rootmail-autoDns rootmail-create-with-autoDNSEnable 1`] = `
       "Properties": {
         "Code": {
           "S3Bucket": "cdk-hnb659fds-assets-1234-us-east-1",
-          "S3Key": "6c446c1aed553f1d86be66d92159d3837550c21b6b97060d0d85c77c6106c425.zip",
+          "S3Key": "298e1b8b4c371973bcd77a80f65069aa59dee5db17d1d2a7fc7e439c531249c4.zip",
         },
         "Environment": {
           "Variables": {
@@ -6484,7 +6484,7 @@ exports[`rootmail-autoDns rootmail-no-autoDNSEnable 1`] = `
       "Properties": {
         "Code": {
           "S3Bucket": "cdk-hnb659fds-assets-1234-us-east-1",
-          "S3Key": "6c446c1aed553f1d86be66d92159d3837550c21b6b97060d0d85c77c6106c425.zip",
+          "S3Key": "298e1b8b4c371973bcd77a80f65069aa59dee5db17d1d2a7fc7e439c531249c4.zip",
         },
         "Environment": {
           "Variables": {
